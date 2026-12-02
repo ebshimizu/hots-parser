@@ -1,11 +1,15 @@
-'use strict'
+'use strict';
 const pino = require('pino');
-const pretty = pino.pretty({forceColor: true})
-pretty.pipe(process.stdout);
-var loglevel = process.env.LOGLEVEL || 'warn';
-module.exports = pino({
-  name: 'hots-parser',
-  safe: true,
-  level: loglevel
-}, pretty);
+const pretty = require('pino-pretty');
+
+const stream = pretty({ colorize: true });
+const loglevel = process.env.LOGLEVEL || 'warn';
+
+module.exports = pino(
+  {
+    name: 'hots-parser',
+    level: loglevel
+  },
+  stream
+);
 
