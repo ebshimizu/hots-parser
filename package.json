@@ -1,6 +1,6 @@
 {
   "name": "hots-parser",
-  "version": "7.55.7",
+  "version": "7.56.0",
   "description": "A node-based Heroes of the Storm match parser.",
   "main": "parser.js",
   "scripts": {
@@ -15,8 +15,12 @@
   "keywords": [
     "nodejs"
   ],
-  "author": "Evan Shimizu <falindrith@gmail.com>",
+  "author": "Jared Meadows <meadowsjared@gmail.com>",
   "contributors": [
+    {
+      "name": "Evan Shimizu",
+      "email": "falindrith@gmail.com"
+    },
     {
       "name": "Justin J. Novack",
       "email": "jnovack@gmail.com"
