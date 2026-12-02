@@ -27,18 +27,7 @@
       "1-Hero-1-1057657",
       "1-Hero-1-10716530"
     ],
-    "heroes": [
-      "Medivh",
-      "Murky",
-      "Samuro",
-      "Zeratul",
-      "Abathur",
-      "The Butcher",
-      "Sonya",
-      "Chromie",
-      "Chen",
-      "Li Li"
-    ],
+    "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur", "The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
     "levelTimes": {
       "0": {
         "1": {
@@ -1026,7 +1015,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1057657",
-          "hero": "Chen"
+          "hero": "Chen",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -1058,7 +1051,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -1090,7 +1087,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-4851729",
+            "hero": "Samuro"
+          }
         }
       },
       {
@@ -1122,7 +1123,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -1154,7 +1159,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -1182,7 +1191,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-5712263",
-          "hero": "Chromie"
+          "hero": "Chromie",
+          "killedBy": {
+            "player": "1-Hero-1-3640301",
+            "hero": "Medivh"
+          }
         }
       },
       {
@@ -1210,7 +1223,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-10716530",
+            "hero": "Li Li"
+          }
         }
       },
       {
@@ -1242,7 +1259,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-733112",
-          "hero": "Abathur"
+          "hero": "Abathur",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -1274,7 +1295,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1286277",
-          "hero": "Sonya"
+          "hero": "Sonya",
+          "killedBy": {
+            "player": "1-Hero-1-4851729",
+            "hero": "Samuro"
+          }
         }
       },
       {
@@ -1302,7 +1327,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -1334,7 +1363,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -1366,7 +1399,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-733112",
-          "hero": "Abathur"
+          "hero": "Abathur",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -1398,7 +1435,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-10716530",
+            "hero": "Li Li"
+          }
         }
       },
       {
@@ -1430,7 +1471,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-733112",
+            "hero": "Abathur"
+          }
         }
       },
       {
@@ -1462,7 +1507,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1286277",
-          "hero": "Sonya"
+          "hero": "Sonya",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -1490,7 +1539,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-1057657",
+            "hero": "Chen"
+          }
         }
       },
       {
@@ -1518,7 +1571,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-1057657",
+            "hero": "Chen"
+          }
         }
       },
       {
@@ -1542,7 +1599,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -1574,7 +1635,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -1602,7 +1667,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-5712263",
-          "hero": "Chromie"
+          "hero": "Chromie",
+          "killedBy": {
+            "player": "1-Hero-1-733112",
+            "hero": "Abathur"
+          }
         }
       },
       {
@@ -1634,7 +1703,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -1662,7 +1735,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-10716530",
+            "hero": "Li Li"
+          }
         }
       },
       {
@@ -1694,7 +1771,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-8201680",
-          "hero": "Zeratul"
+          "hero": "Zeratul",
+          "killedBy": {
+            "player": "1-Hero-1-1057657",
+            "hero": "Chen"
+          }
         }
       },
       {
@@ -1726,7 +1807,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-9827869",
-          "hero": "The Butcher"
+          "hero": "The Butcher",
+          "killedBy": {
+            "player": "1-Hero-1-4851729",
+            "hero": "Samuro"
+          }
         }
       },
       {
@@ -1754,7 +1839,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -1782,7 +1871,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-733112",
+            "hero": "Abathur"
+          }
         }
       },
       {
@@ -1810,7 +1903,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -1838,7 +1935,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1057657",
-          "hero": "Chen"
+          "hero": "Chen",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -1862,7 +1963,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-733112",
-          "hero": "Abathur"
+          "hero": "Abathur",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -1890,7 +1995,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1286277",
-          "hero": "Sonya"
+          "hero": "Sonya",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -1914,7 +2023,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-5712263",
-          "hero": "Chromie"
+          "hero": "Chromie",
+          "killedBy": {
+            "player": "1-Hero-1-1579299",
+            "hero": "Murky"
+          }
         }
       },
       {
@@ -1946,7 +2059,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-9827869",
-          "hero": "The Butcher"
+          "hero": "The Butcher",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -1970,7 +2087,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -1994,7 +2115,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -2018,7 +2143,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -2050,7 +2179,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-1579299",
+            "hero": "Murky"
+          }
         }
       },
       {
@@ -2082,7 +2215,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -2114,7 +2251,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2142,7 +2283,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2162,7 +2307,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1286277",
-          "hero": "Sonya"
+          "hero": "Sonya",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -2186,7 +2335,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1057657",
-          "hero": "Chen"
+          "hero": "Chen",
+          "killedBy": {
+            "player": "1-Hero-1-733112",
+            "hero": "Abathur"
+          }
         }
       },
       {
@@ -2206,7 +2359,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-10716530",
+            "hero": "Li Li"
+          }
         }
       },
       {
@@ -2230,7 +2387,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-733112",
+            "hero": "Abathur"
+          }
         }
       },
       {
@@ -2258,7 +2419,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-733112",
-          "hero": "Abathur"
+          "hero": "Abathur",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2286,7 +2451,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-8201680",
-          "hero": "Zeratul"
+          "hero": "Zeratul",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -2314,7 +2483,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -2342,7 +2515,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2362,7 +2539,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1286277",
-          "hero": "Sonya"
+          "hero": "Sonya",
+          "killedBy": {
+            "player": "1-Hero-1-3640301",
+            "hero": "Medivh"
+          }
         }
       },
       {
@@ -2394,7 +2575,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-3640301",
+            "hero": "Medivh"
+          }
         }
       },
       {
@@ -2426,7 +2611,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-9827869",
-          "hero": "The Butcher"
+          "hero": "The Butcher",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -2458,7 +2647,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1057657",
-          "hero": "Chen"
+          "hero": "Chen",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -2486,7 +2679,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2514,7 +2711,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2546,7 +2747,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-10716530",
-          "hero": "Li Li"
+          "hero": "Li Li",
+          "killedBy": {
+            "player": "1-Hero-1-1579299",
+            "hero": "Murky"
+          }
         }
       },
       {
@@ -2570,7 +2775,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -2594,7 +2803,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-5712263",
+            "hero": "Chromie"
+          }
         }
       },
       {
@@ -2614,7 +2827,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-9827869",
-          "hero": "The Butcher"
+          "hero": "The Butcher",
+          "killedBy": {
+            "player": "1-Hero-1-733112",
+            "hero": "Abathur"
+          }
         }
       },
       {
@@ -2638,7 +2855,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-733112",
-          "hero": "Abathur"
+          "hero": "Abathur",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2662,7 +2883,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-8201680",
-          "hero": "Zeratul"
+          "hero": "Zeratul",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -2694,7 +2919,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-9827869",
-          "hero": "The Butcher"
+          "hero": "The Butcher",
+          "killedBy": {
+            "player": "1-Hero-1-8201680",
+            "hero": "Zeratul"
+          }
         }
       },
       {
@@ -2726,7 +2955,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1057657",
-          "hero": "Chen"
+          "hero": "Chen",
+          "killedBy": {
+            "player": "1-Hero-1-4851729",
+            "hero": "Samuro"
+          }
         }
       },
       {
@@ -2758,7 +2991,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1286277",
-          "hero": "Sonya"
+          "hero": "Sonya",
+          "killedBy": {
+            "player": "1-Hero-1-3640301",
+            "hero": "Medivh"
+          }
         }
       },
       {
@@ -2786,7 +3023,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       },
       {
@@ -2814,7 +3055,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-5712263",
-          "hero": "Chromie"
+          "hero": "Chromie",
+          "killedBy": {
+            "player": "1-Hero-1-733112",
+            "hero": "Abathur"
+          }
         }
       },
       {
@@ -2842,7 +3087,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-1579299",
-          "hero": "Murky"
+          "hero": "Murky",
+          "killedBy": {
+            "player": "1-Hero-1-10716530",
+            "hero": "Li Li"
+          }
         }
       },
       {
@@ -2870,7 +3119,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-3640301",
-          "hero": "Medivh"
+          "hero": "Medivh",
+          "killedBy": {
+            "player": "1-Hero-1-10716530",
+            "hero": "Li Li"
+          }
         }
       },
       {
@@ -2898,7 +3151,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-733112",
-          "hero": "Abathur"
+          "hero": "Abathur",
+          "killedBy": {
+            "player": "1-Hero-1-1286277",
+            "hero": "Sonya"
+          }
         }
       },
       {
@@ -2918,7 +3175,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-9827869",
-          "hero": "The Butcher"
+          "hero": "The Butcher",
+          "killedBy": {
+            "player": "1-Hero-1-4851729",
+            "hero": "Samuro"
+          }
         }
       },
       {
@@ -2946,7 +3207,11 @@
         ],
         "victim": {
           "player": "1-Hero-1-4851729",
-          "hero": "Samuro"
+          "hero": "Samuro",
+          "killedBy": {
+            "player": "1-Hero-1-9827869",
+            "hero": "The Butcher"
+          }
         }
       }
     ],
@@ -3140,34 +3405,10 @@
     },
     "teams": {
       "0": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -3574,34 +3815,10 @@
         }
       },
       "1": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -4369,9 +4586,7 @@
       "tag": 1812,
       "team": 0,
       "gameStats": {
-        "awards": [
-          "EndOfMatchAwardClutchHealerBoolean"
-        ],
+        "awards": ["EndOfMatchAwardClutchHealerBoolean"],
         "Takedowns": 20,
         "Deaths": 12,
         "TownKills": 0,
@@ -4520,7 +4735,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -4552,7 +4771,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -4580,7 +4803,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -4612,7 +4839,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -4644,7 +4875,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -4676,7 +4911,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -4708,7 +4947,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -4736,7 +4979,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -4768,7 +5015,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -4800,7 +5051,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -4824,7 +5079,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -4844,7 +5103,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -4876,7 +5139,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -4908,7 +5175,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -4940,7 +5211,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -4972,7 +5247,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -5004,7 +5283,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -5036,7 +5319,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -5068,7 +5355,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -5096,7 +5387,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         }
       ],
@@ -5130,7 +5425,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -5158,7 +5457,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -5186,7 +5489,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -5218,7 +5525,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -5246,7 +5557,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -5274,7 +5589,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -5298,7 +5617,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -5318,7 +5641,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -5346,7 +5673,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -5370,7 +5701,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -5398,7 +5733,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -5426,7 +5765,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         }
       ],
@@ -5463,7 +5806,9 @@
                 }
               ],
               "died": 40.5,
-              "duration": 75.5
+              "duration": 75.5,
+              "killerPlayerId": 7,
+              "killerLoop": 1854
             },
             {
               "born": 45.5,
@@ -5535,7 +5880,9 @@
                 }
               ],
               "died": 210.1875,
-              "duration": 164.6875
+              "duration": 164.6875,
+              "killerPlayerId": 6,
+              "killerLoop": 4569
             },
             {
               "born": 220.6875,
@@ -5602,7 +5949,9 @@
                 }
               ],
               "died": 346.5,
-              "duration": 125.8125
+              "duration": 125.8125,
+              "killerPlayerId": 9,
+              "killerLoop": 6750
             },
             {
               "born": 364,
@@ -5624,7 +5973,9 @@
                 }
               ],
               "died": 401.5625,
-              "duration": 37.5625
+              "duration": 37.5625,
+              "killerPlayerId": 6,
+              "killerLoop": 7631
             },
             {
               "born": 421.0625,
@@ -5656,7 +6007,9 @@
                 }
               ],
               "died": 472.875,
-              "duration": 51.8125
+              "duration": 51.8125,
+              "killerPlayerId": 7,
+              "killerLoop": 8772
             },
             {
               "born": 480.125,
@@ -5673,7 +6026,9 @@
                 }
               ],
               "died": 490.5,
-              "duration": 10.375
+              "duration": 10.375,
+              "killerPlayerId": 8,
+              "killerLoop": 9054
             },
             {
               "born": 517.5,
@@ -5700,7 +6055,9 @@
                 }
               ],
               "died": 567.375,
-              "duration": 49.875
+              "duration": 49.875,
+              "killerPlayerId": 12,
+              "killerLoop": 10284
             },
             {
               "born": 600.375,
@@ -5757,7 +6114,9 @@
                 }
               ],
               "died": 684.25,
-              "duration": 83.875
+              "duration": 83.875,
+              "killerPlayerId": 10,
+              "killerLoop": 12154
             },
             {
               "born": 726.3125,
@@ -5814,7 +6173,9 @@
                 }
               ],
               "died": 849.875,
-              "duration": 123.5625
+              "duration": 123.5625,
+              "killerPlayerId": 6,
+              "killerLoop": 14804
             },
             {
               "born": 856.3125,
@@ -5836,7 +6197,9 @@
                 }
               ],
               "died": 871.375,
-              "duration": 15.0625
+              "duration": 15.0625,
+              "killerPlayerId": 8,
+              "killerLoop": 15148
             },
             {
               "born": 913.375,
@@ -5903,7 +6266,9 @@
                 }
               ],
               "died": 1066,
-              "duration": 152.625
+              "duration": 152.625,
+              "killerPlayerId": 6,
+              "killerLoop": 18262
             },
             {
               "born": 1071.75,
@@ -5930,7 +6295,9 @@
                 }
               ],
               "died": 1098.75,
-              "duration": 27
+              "duration": 27,
+              "killerPlayerId": 10,
+              "killerLoop": 18786
             },
             {
               "born": 1140.75,
@@ -6097,34 +6464,10 @@
       "win": false,
       "internalHeroName": "HeroAuriel",
       "with": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -6531,34 +6874,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -6877,58 +7196,19 @@
         }
       },
       "lifespan": [
-        [
-          -35,
-          40.5
-        ],
-        [
-          45.5,
-          210.1875
-        ],
-        [
-          220.6875,
-          346.5
-        ],
-        [
-          364,
-          401.5625
-        ],
-        [
-          421.0625,
-          472.875
-        ],
-        [
-          480.125,
-          490.5
-        ],
-        [
-          517.5,
-          567.375
-        ],
-        [
-          600.375,
-          684.25
-        ],
-        [
-          726.3125,
-          849.875
-        ],
-        [
-          856.3125,
-          871.375
-        ],
-        [
-          913.375,
-          1066
-        ],
-        [
-          1071.75,
-          1098.75
-        ],
-        [
-          1140.75,
-          1188
-        ]
+        [-35, 40.5],
+        [45.5, 210.1875],
+        [220.6875, 346.5],
+        [364, 401.5625],
+        [421.0625, 472.875],
+        [480.125, 490.5],
+        [517.5, 567.375],
+        [600.375, 684.25],
+        [726.3125, 849.875],
+        [856.3125, 871.375],
+        [913.375, 1066],
+        [1071.75, 1098.75],
+        [1140.75, 1188]
       ]
     },
     "1-Hero-1-1579299": {
@@ -7090,7 +7370,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7122,7 +7406,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -7150,7 +7438,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -7182,7 +7474,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -7214,7 +7510,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -7246,7 +7546,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7274,7 +7578,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -7306,7 +7614,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -7334,7 +7646,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -7362,7 +7678,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7390,7 +7710,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7414,7 +7738,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -7446,7 +7774,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7478,7 +7810,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -7502,7 +7838,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -7534,7 +7874,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -7566,7 +7910,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7598,7 +7946,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7630,7 +7982,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -7662,7 +8018,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -7694,7 +8054,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -7726,7 +8090,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         }
       ],
@@ -7760,7 +8128,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -7788,7 +8160,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -7820,7 +8196,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -7848,7 +8228,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -7880,7 +8264,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -7904,7 +8292,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -7936,7 +8328,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -7964,7 +8360,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -7992,7 +8392,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -8020,7 +8424,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         }
       ],
@@ -8082,7 +8490,9 @@
                 }
               ],
               "died": 101.625,
-              "duration": 136.125
+              "duration": 136.125,
+              "killerPlayerId": 6,
+              "killerLoop": 2832
             },
             {
               "born": 107.625,
@@ -8109,7 +8519,9 @@
                 }
               ],
               "died": 155.4375,
-              "duration": 47.8125
+              "duration": 47.8125,
+              "killerPlayerId": 10,
+              "killerLoop": 3693
             },
             {
               "born": 163.4375,
@@ -8156,7 +8568,9 @@
                 }
               ],
               "died": 247.625,
-              "duration": 84.1875
+              "duration": 84.1875,
+              "killerPlayerId": 6,
+              "killerLoop": 5168
             },
             {
               "born": 259.625,
@@ -8193,7 +8607,9 @@
                 }
               ],
               "died": 342.5,
-              "duration": 82.875
+              "duration": 82.875,
+              "killerPlayerId": 9,
+              "killerLoop": 6686
             },
             {
               "born": 360,
@@ -8225,7 +8641,9 @@
                 }
               ],
               "died": 410.4375,
-              "duration": 50.4375
+              "duration": 50.4375,
+              "killerPlayerId": 7,
+              "killerLoop": 7773
             },
             {
               "born": 429.9375,
@@ -8282,7 +8700,9 @@
                 }
               ],
               "died": 564.875,
-              "duration": 134.9375
+              "duration": 134.9375,
+              "killerPlayerId": 8,
+              "killerLoop": 10244
             },
             {
               "born": 597.875,
@@ -8309,7 +8729,9 @@
                 }
               ],
               "died": 636.3125,
-              "duration": 38.4375
+              "duration": 38.4375,
+              "killerPlayerId": 6,
+              "killerLoop": 11387
             },
             {
               "born": 675.3125,
@@ -8346,7 +8768,9 @@
                 }
               ],
               "died": 719.375,
-              "duration": 44.0625
+              "duration": 44.0625,
+              "killerPlayerId": 8,
+              "killerLoop": 12716
             },
             {
               "born": 761.375,
@@ -8398,7 +8822,9 @@
                 }
               ],
               "died": 856.875,
-              "duration": 95.5
+              "duration": 95.5,
+              "killerPlayerId": 6,
+              "killerLoop": 14916
             },
             {
               "born": 898.875,
@@ -8470,7 +8896,9 @@
                 }
               ],
               "died": 1083.0625,
-              "duration": 184.1875
+              "duration": 184.1875,
+              "killerPlayerId": 10,
+              "killerLoop": 18535
             },
             {
               "born": 1125.0625,
@@ -8627,34 +9055,10 @@
       "win": false,
       "internalHeroName": "HeroStitches",
       "with": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -9061,34 +9465,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -9407,50 +9787,17 @@
         }
       },
       "lifespan": [
-        [
-          -34.5,
-          101.625
-        ],
-        [
-          107.625,
-          155.4375
-        ],
-        [
-          163.4375,
-          247.625
-        ],
-        [
-          259.625,
-          342.5
-        ],
-        [
-          360,
-          410.4375
-        ],
-        [
-          429.9375,
-          564.875
-        ],
-        [
-          597.875,
-          636.3125
-        ],
-        [
-          675.3125,
-          719.375
-        ],
-        [
-          761.375,
-          856.875
-        ],
-        [
-          898.875,
-          1083.0625
-        ],
-        [
-          1125.0625,
-          1188
-        ]
+        [-34.5, 101.625],
+        [107.625, 155.4375],
+        [163.4375, 247.625],
+        [259.625, 342.5],
+        [360, 410.4375],
+        [429.9375, 564.875],
+        [597.875, 636.3125],
+        [675.3125, 719.375],
+        [761.375, 856.875],
+        [898.875, 1083.0625],
+        [1125.0625, 1188]
       ]
     },
     "1-Hero-1-4851729": {
@@ -9612,7 +9959,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -9644,7 +9995,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -9676,7 +10031,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -9708,7 +10067,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -9740,7 +10103,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -9764,7 +10131,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -9792,7 +10163,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -9824,7 +10199,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -9852,7 +10231,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -9880,7 +10263,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -9908,7 +10295,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -9932,7 +10323,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -9964,7 +10359,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -9996,7 +10395,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -10028,7 +10431,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -10060,7 +10467,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -10092,7 +10503,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -10124,7 +10539,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -10156,7 +10575,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -10188,7 +10611,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -10220,7 +10647,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -10248,7 +10679,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -10268,7 +10703,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         }
       ],
@@ -10302,7 +10741,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -10334,7 +10777,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -10362,7 +10809,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -10386,7 +10837,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -10418,7 +10873,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -10446,7 +10905,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -10474,7 +10937,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -10498,7 +10965,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -10526,7 +10997,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         }
       ],
@@ -10583,7 +11058,9 @@
                 }
               ],
               "died": 126.1875,
-              "duration": 160.1875
+              "duration": 160.1875,
+              "killerPlayerId": 12,
+              "killerLoop": 3225
             },
             {
               "born": 133.1875,
@@ -10650,7 +11127,9 @@
                 }
               ],
               "died": 269.9375,
-              "duration": 136.75
+              "duration": 136.75,
+              "killerPlayerId": 10,
+              "killerLoop": 5525
             },
             {
               "born": 281.9375,
@@ -10702,7 +11181,9 @@
                 }
               ],
               "died": 410.8125,
-              "duration": 128.875
+              "duration": 128.875,
+              "killerPlayerId": 10,
+              "killerLoop": 7779
             },
             {
               "born": 430.3125,
@@ -10754,7 +11235,9 @@
                 }
               ],
               "died": 564.0625,
-              "duration": 133.75
+              "duration": 133.75,
+              "killerPlayerId": 6,
+              "killerLoop": 10231
             },
             {
               "born": 597.0625,
@@ -10776,7 +11259,9 @@
                 }
               ],
               "died": 627.4375,
-              "duration": 30.375
+              "duration": 30.375,
+              "killerPlayerId": 7,
+              "killerLoop": 11245
             },
             {
               "born": 636.125,
@@ -10803,7 +11288,9 @@
                 }
               ],
               "died": 646.3125,
-              "duration": 10.1875
+              "duration": 10.1875,
+              "killerPlayerId": 6,
+              "killerLoop": 11547
             },
             {
               "born": 685.3125,
@@ -10835,7 +11322,9 @@
                 }
               ],
               "died": 728.0625,
-              "duration": 42.75
+              "duration": 42.75,
+              "killerPlayerId": 6,
+              "killerLoop": 12855
             },
             {
               "born": 770.0625,
@@ -10887,7 +11376,9 @@
                 }
               ],
               "died": 875.125,
-              "duration": 105.0625
+              "duration": 105.0625,
+              "killerPlayerId": 8,
+              "killerLoop": 15208
             },
             {
               "born": 917.125,
@@ -10969,7 +11460,9 @@
                 }
               ],
               "died": 1135.1875,
-              "duration": 218.0625
+              "duration": 218.0625,
+              "killerPlayerId": 6,
+              "killerLoop": 19369
             }
           ],
           "name": "HeroTychus"
@@ -11136,34 +11629,10 @@
       "win": false,
       "internalHeroName": "HeroTychus",
       "with": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -11570,34 +12039,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -11916,42 +12361,15 @@
         }
       },
       "lifespan": [
-        [
-          -34,
-          126.1875
-        ],
-        [
-          133.1875,
-          269.9375
-        ],
-        [
-          281.9375,
-          410.8125
-        ],
-        [
-          430.3125,
-          564.0625
-        ],
-        [
-          597.0625,
-          627.4375
-        ],
-        [
-          636.125,
-          646.3125
-        ],
-        [
-          685.3125,
-          728.0625
-        ],
-        [
-          770.0625,
-          875.125
-        ],
-        [
-          917.125,
-          1135.1875
-        ]
+        [-34, 126.1875],
+        [133.1875, 269.9375],
+        [281.9375, 410.8125],
+        [430.3125, 564.0625],
+        [597.0625, 627.4375],
+        [636.125, 646.3125],
+        [685.3125, 728.0625],
+        [770.0625, 875.125],
+        [917.125, 1135.1875]
       ]
     },
     "1-Hero-1-8201680": {
@@ -11964,9 +12382,7 @@
       "tag": 3738,
       "team": 0,
       "gameStats": {
-        "awards": [
-          "EndOfMatchAwardMostHeroDamageDoneBoolean"
-        ],
+        "awards": ["EndOfMatchAwardMostHeroDamageDoneBoolean"],
         "Takedowns": 27,
         "Deaths": 3,
         "TownKills": 0,
@@ -12115,7 +12531,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12147,7 +12567,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -12175,7 +12599,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -12207,7 +12635,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -12239,7 +12671,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -12271,7 +12707,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12295,7 +12735,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12323,7 +12767,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -12355,7 +12803,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -12383,7 +12835,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12411,7 +12867,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12435,7 +12895,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -12467,7 +12931,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12499,7 +12967,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -12519,7 +12991,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12543,7 +13019,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -12567,7 +13047,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -12599,7 +13083,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -12631,7 +13119,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12663,7 +13155,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12695,7 +13191,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -12715,7 +13215,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -12747,7 +13251,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -12779,7 +13287,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -12811,7 +13323,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -12839,7 +13355,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -12859,7 +13379,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         }
       ],
@@ -12893,7 +13417,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -12921,7 +13449,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -12945,7 +13477,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         }
       ],
@@ -13132,7 +13668,9 @@
                 }
               ],
               "died": 463.375,
-              "duration": 496.875
+              "duration": 496.875,
+              "killerPlayerId": 9,
+              "killerLoop": 8620
             },
             {
               "born": 485.375,
@@ -13234,7 +13772,9 @@
                 }
               ],
               "died": 714,
-              "duration": 228.625
+              "duration": 228.625,
+              "killerPlayerId": 8,
+              "killerLoop": 12630
             },
             {
               "born": 756,
@@ -13301,7 +13841,9 @@
                 }
               ],
               "died": 899.375,
-              "duration": 143.375
+              "duration": 143.375,
+              "killerPlayerId": 7,
+              "killerLoop": 15596
             },
             {
               "born": 941.375,
@@ -13533,34 +14075,10 @@
       "win": false,
       "internalHeroName": "HeroWitchDoctor",
       "with": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -13967,34 +14485,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -14313,22 +14807,10 @@
         }
       },
       "lifespan": [
-        [
-          -33.5,
-          463.375
-        ],
-        [
-          485.375,
-          714
-        ],
-        [
-          756,
-          899.375
-        ],
-        [
-          941.375,
-          1188
-        ]
+        [-33.5, 463.375],
+        [485.375, 714],
+        [756, 899.375],
+        [941.375, 1188]
       ]
     },
     "1-Hero-1-733112": {
@@ -14341,9 +14823,7 @@
       "tag": 1871,
       "team": 0,
       "gameStats": {
-        "awards": [
-          "EndOfMatchAwardMostSilencesBoolean"
-        ],
+        "awards": ["EndOfMatchAwardMostSilencesBoolean"],
         "Takedowns": 27,
         "Deaths": 6,
         "TownKills": 0,
@@ -14492,7 +14972,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -14524,7 +15008,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -14552,7 +15040,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -14584,7 +15076,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -14616,7 +15112,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -14648,7 +15148,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -14672,7 +15176,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -14700,7 +15208,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -14732,7 +15244,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -14760,7 +15276,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -14788,7 +15308,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -14816,7 +15340,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -14848,7 +15376,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -14880,7 +15412,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -14900,7 +15436,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -14924,7 +15464,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -14948,7 +15492,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -14968,7 +15516,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -15000,7 +15552,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -15032,7 +15588,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -15064,7 +15624,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -15096,7 +15660,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -15116,7 +15684,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -15148,7 +15720,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -15180,7 +15756,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -15212,7 +15792,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -15240,7 +15824,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         }
       ],
@@ -15274,7 +15862,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -15306,7 +15898,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -15330,7 +15926,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -15358,7 +15958,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -15382,7 +15986,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -15410,7 +16018,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         }
       ],
@@ -15492,7 +16104,9 @@
                 }
               ],
               "died": 189.75,
-              "duration": 222.75
+              "duration": 222.75,
+              "killerPlayerId": 7,
+              "killerLoop": 4242
             },
             {
               "born": 198.75,
@@ -15524,7 +16138,9 @@
                 }
               ],
               "died": 268.875,
-              "duration": 70.125
+              "duration": 70.125,
+              "killerPlayerId": 8,
+              "killerLoop": 5508
             },
             {
               "born": 280.875,
@@ -15601,7 +16217,9 @@
                 }
               ],
               "died": 500.75,
-              "duration": 219.875
+              "duration": 219.875,
+              "killerPlayerId": 8,
+              "killerLoop": 9218
             },
             {
               "born": 527.75,
@@ -15678,7 +16296,9 @@
                 }
               ],
               "died": 709.875,
-              "duration": 182.125
+              "duration": 182.125,
+              "killerPlayerId": 6,
+              "killerLoop": 12564
             },
             {
               "born": 751.875,
@@ -15745,7 +16365,9 @@
                 }
               ],
               "died": 890.625,
-              "duration": 138.75
+              "duration": 138.75,
+              "killerPlayerId": 6,
+              "killerLoop": 15456
             },
             {
               "born": 932.625,
@@ -15817,7 +16439,9 @@
                 }
               ],
               "died": 1102.9375,
-              "duration": 170.3125
+              "duration": 170.3125,
+              "killerPlayerId": 7,
+              "killerLoop": 18853
             },
             {
               "born": 1144.9375,
@@ -16009,34 +16633,10 @@
       "win": false,
       "internalHeroName": "HeroAlarak",
       "with": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -16443,34 +17043,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -16789,34 +17365,13 @@
         }
       },
       "lifespan": [
-        [
-          -33,
-          189.75
-        ],
-        [
-          198.75,
-          268.875
-        ],
-        [
-          280.875,
-          500.75
-        ],
-        [
-          527.75,
-          709.875
-        ],
-        [
-          751.875,
-          890.625
-        ],
-        [
-          932.625,
-          1102.9375
-        ],
-        [
-          1144.9375,
-          1188
-        ]
+        [-33, 189.75],
+        [198.75, 268.875],
+        [280.875, 500.75],
+        [527.75, 709.875],
+        [751.875, 890.625],
+        [932.625, 1102.9375],
+        [1144.9375, 1188]
       ]
     },
     "1-Hero-1-9827869": {
@@ -16978,7 +17533,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -17010,7 +17569,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17042,7 +17605,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17070,7 +17637,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -17102,7 +17673,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -17130,7 +17705,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17162,7 +17741,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17194,7 +17777,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -17226,7 +17813,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -17254,7 +17845,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -17282,7 +17877,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -17314,7 +17913,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17346,7 +17949,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -17374,7 +17981,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -17406,7 +18017,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -17430,7 +18045,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17462,7 +18081,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -17494,7 +18117,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17522,7 +18149,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17542,7 +18173,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -17570,7 +18205,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17598,7 +18237,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -17626,7 +18269,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -17654,7 +18301,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17682,7 +18333,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17710,7 +18365,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17734,7 +18393,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -17758,7 +18421,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -17782,7 +18449,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17810,7 +18481,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -17838,7 +18513,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -17866,7 +18545,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -17894,7 +18577,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -17922,7 +18609,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         }
       ],
@@ -17956,7 +18647,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -17988,7 +18683,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -18020,7 +18719,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -18040,7 +18743,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -18072,7 +18779,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -18092,7 +18803,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-9827869",
-            "hero": "The Butcher"
+            "hero": "The Butcher",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         }
       ],
@@ -18299,7 +19014,9 @@
                 }
               ],
               "died": 464.8125,
-              "duration": 499.8125
+              "duration": 499.8125,
+              "killerPlayerId": 3,
+              "killerLoop": 8643
             },
             {
               "born": 491.8125,
@@ -18331,7 +19048,9 @@
                 }
               ],
               "died": 559.5,
-              "duration": 67.6875
+              "duration": 67.6875,
+              "killerPlayerId": 4,
+              "killerLoop": 10158
             },
             {
               "born": 592.5,
@@ -18428,7 +19147,9 @@
                 }
               ],
               "died": 788.5625,
-              "duration": 196.0625
+              "duration": 196.0625,
+              "killerPlayerId": 4,
+              "killerLoop": 13823
             },
             {
               "born": 830.5625,
@@ -18455,7 +19176,9 @@
                 }
               ],
               "died": 884.375,
-              "duration": 53.8125
+              "duration": 53.8125,
+              "killerPlayerId": 5,
+              "killerLoop": 15356
             },
             {
               "born": 926.375,
@@ -18492,7 +19215,9 @@
                 }
               ],
               "died": 1006.0625,
-              "duration": 79.6875
+              "duration": 79.6875,
+              "killerPlayerId": 4,
+              "killerLoop": 17303
             },
             {
               "born": 1048.0625,
@@ -18534,7 +19259,9 @@
                 }
               ],
               "died": 1129.375,
-              "duration": 81.3125
+              "duration": 81.3125,
+              "killerPlayerId": 3,
+              "killerLoop": 19276
             }
           ],
           "name": "HeroWitchDoctor"
@@ -18685,34 +19412,10 @@
       "win": true,
       "internalHeroName": "HeroWitchDoctor",
       "with": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -19031,34 +19734,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -19465,30 +20144,12 @@
         }
       },
       "lifespan": [
-        [
-          -35,
-          464.8125
-        ],
-        [
-          491.8125,
-          559.5
-        ],
-        [
-          592.5,
-          788.5625
-        ],
-        [
-          830.5625,
-          884.375
-        ],
-        [
-          926.375,
-          1006.0625
-        ],
-        [
-          1048.0625,
-          1129.375
-        ]
+        [-35, 464.8125],
+        [491.8125, 559.5],
+        [592.5, 788.5625],
+        [830.5625, 884.375],
+        [926.375, 1006.0625],
+        [1048.0625, 1129.375]
       ]
     },
     "1-Hero-1-1286277": {
@@ -19501,9 +20162,7 @@
       "tag": 1652,
       "team": 1,
       "gameStats": {
-        "awards": [
-          "EndOfMatchAwardMostRootsBoolean"
-        ],
+        "awards": ["EndOfMatchAwardMostRootsBoolean"],
         "Takedowns": 33,
         "Deaths": 6,
         "TownKills": 0,
@@ -19652,7 +20311,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -19684,7 +20347,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -19716,7 +20383,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -19744,7 +20415,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -19776,7 +20451,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -19808,7 +20487,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -19840,7 +20523,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -19872,7 +20559,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -19904,7 +20595,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -19936,7 +20631,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -19964,7 +20663,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -19996,7 +20699,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -20024,7 +20731,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -20052,7 +20763,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -20076,7 +20791,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -20100,7 +20819,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -20124,7 +20847,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -20156,7 +20883,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -20188,7 +20919,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -20216,7 +20951,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -20244,7 +20983,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -20272,7 +21015,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -20300,7 +21047,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -20328,7 +21079,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -20356,7 +21111,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -20384,7 +21143,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -20408,7 +21171,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -20432,7 +21199,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -20456,7 +21227,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -20484,7 +21259,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -20512,7 +21291,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -20540,7 +21323,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -20568,7 +21355,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         }
       ],
@@ -20602,7 +21393,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -20634,7 +21429,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -20662,7 +21461,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -20682,7 +21485,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -20702,7 +21509,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -20734,7 +21545,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1286277",
-            "hero": "Sonya"
+            "hero": "Sonya",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         }
       ],
@@ -20816,7 +21631,9 @@
                 }
               ],
               "died": 189.8125,
-              "duration": 224.3125
+              "duration": 224.3125,
+              "killerPlayerId": 3,
+              "killerLoop": 4243
             },
             {
               "born": 200.3125,
@@ -20873,7 +21690,9 @@
                 }
               ],
               "died": 336.8125,
-              "duration": 136.5
+              "duration": 136.5,
+              "killerPlayerId": 4,
+              "killerLoop": 6595
             },
             {
               "born": 354.3125,
@@ -20930,7 +21749,9 @@
                 }
               ],
               "died": 501.625,
-              "duration": 147.3125
+              "duration": 147.3125,
+              "killerPlayerId": 4,
+              "killerLoop": 9232
             },
             {
               "born": 531.625,
@@ -20977,7 +21798,9 @@
                 }
               ],
               "died": 653.5,
-              "duration": 121.875
+              "duration": 121.875,
+              "killerPlayerId": 4,
+              "killerLoop": 11662
             },
             {
               "born": 695.5,
@@ -21019,7 +21842,9 @@
                 }
               ],
               "died": 759,
-              "duration": 63.5
+              "duration": 63.5,
+              "killerPlayerId": 11,
+              "killerLoop": 13350
             },
             {
               "born": 801,
@@ -21101,7 +21926,9 @@
                 }
               ],
               "died": 1027.875,
-              "duration": 226.875
+              "duration": 226.875,
+              "killerPlayerId": 1,
+              "killerLoop": 17652
             },
             {
               "born": 1069.875,
@@ -21333,34 +22160,10 @@
       "win": true,
       "internalHeroName": "HeroNecromancer",
       "with": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -21679,34 +22482,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -22113,34 +22892,13 @@
         }
       },
       "lifespan": [
-        [
-          -34.5,
-          189.8125
-        ],
-        [
-          200.3125,
-          336.8125
-        ],
-        [
-          354.3125,
-          501.625
-        ],
-        [
-          531.625,
-          653.5
-        ],
-        [
-          695.5,
-          759
-        ],
-        [
-          801,
-          1027.875
-        ],
-        [
-          1069.875,
-          1188
-        ]
+        [-34.5, 189.8125],
+        [200.3125, 336.8125],
+        [354.3125, 501.625],
+        [531.625, 653.5],
+        [695.5, 759],
+        [801, 1027.875],
+        [1069.875, 1188]
       ]
     },
     "1-Hero-1-5712263": {
@@ -22153,9 +22911,7 @@
       "tag": 1750,
       "team": 1,
       "gameStats": {
-        "awards": [
-          "EndOfMatchAwardMVPBoolean"
-        ],
+        "awards": ["EndOfMatchAwardMVPBoolean"],
         "Takedowns": 34,
         "Deaths": 4,
         "TownKills": 0,
@@ -22304,7 +23060,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -22336,7 +23096,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22368,7 +23132,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22400,7 +23168,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -22428,7 +23200,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22460,7 +23236,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22492,7 +23272,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -22524,7 +23308,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -22552,7 +23340,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -22580,7 +23372,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -22612,7 +23408,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22644,7 +23444,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -22672,7 +23476,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -22704,7 +23512,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -22732,7 +23544,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -22760,7 +23576,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -22784,7 +23604,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -22808,7 +23632,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22832,7 +23660,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -22856,7 +23688,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -22888,7 +23724,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -22920,7 +23760,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22948,7 +23792,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -22976,7 +23824,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -23004,7 +23856,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -23032,7 +23888,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -23060,7 +23920,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -23088,7 +23952,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -23116,7 +23984,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -23140,7 +24012,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -23164,7 +24040,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -23188,7 +24068,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -23212,7 +24096,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -23240,7 +24128,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         }
       ],
@@ -23270,7 +24162,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -23298,7 +24194,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -23322,7 +24222,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -23350,7 +24254,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-5712263",
-            "hero": "Chromie"
+            "hero": "Chromie",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         }
       ],
@@ -23412,7 +24320,9 @@
                 }
               ],
               "died": 134.125,
-              "duration": 168.125
+              "duration": 168.125,
+              "killerPlayerId": 1,
+              "killerLoop": 3352
             },
             {
               "born": 142.125,
@@ -23514,7 +24424,9 @@
                 }
               ],
               "died": 408.625,
-              "duration": 266.5
+              "duration": 266.5,
+              "killerPlayerId": 5,
+              "killerLoop": 7744
             },
             {
               "born": 430.625,
@@ -23551,7 +24463,9 @@
                 }
               ],
               "died": 508.125,
-              "duration": 77.5
+              "duration": 77.5,
+              "killerPlayerId": 2,
+              "killerLoop": 9336
             },
             {
               "born": 538.125,
@@ -23733,7 +24647,9 @@
                 }
               ],
               "died": 1080.5,
-              "duration": 542.375
+              "duration": 542.375,
+              "killerPlayerId": 5,
+              "killerLoop": 18494
             },
             {
               "born": 1122.5,
@@ -23981,34 +24897,10 @@
       "win": true,
       "internalHeroName": "HeroZarya",
       "with": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -24327,34 +25219,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -24761,26 +25629,11 @@
         }
       },
       "lifespan": [
-        [
-          -34,
-          134.125
-        ],
-        [
-          142.125,
-          408.625
-        ],
-        [
-          430.625,
-          508.125
-        ],
-        [
-          538.125,
-          1080.5
-        ],
-        [
-          1122.5,
-          1188
-        ]
+        [-34, 134.125],
+        [142.125, 408.625],
+        [430.625, 508.125],
+        [538.125, 1080.5],
+        [1122.5, 1188]
       ]
     },
     "1-Hero-1-1057657": {
@@ -24942,7 +25795,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -24974,7 +25831,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25006,7 +25867,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25034,7 +25899,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -25066,7 +25935,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -25094,7 +25967,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25126,7 +26003,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25158,7 +26039,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -25190,7 +26075,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -25218,7 +26107,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -25246,7 +26139,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -25278,7 +26175,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25310,7 +26211,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -25342,7 +26247,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -25370,7 +26279,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -25398,7 +26311,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -25422,7 +26339,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -25446,7 +26367,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25470,7 +26395,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -25494,7 +26423,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -25526,7 +26459,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -25558,7 +26495,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25586,7 +26527,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25614,7 +26559,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -25642,7 +26591,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25666,7 +26619,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25690,7 +26647,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -25718,7 +26679,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -25746,7 +26711,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -25774,7 +26743,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -25802,7 +26775,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -25830,7 +26807,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         }
       ],
@@ -25864,7 +26845,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -25892,7 +26877,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -25916,7 +26905,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -25948,7 +26941,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -25980,7 +26977,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1057657",
-            "hero": "Chen"
+            "hero": "Chen",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         }
       ],
@@ -26017,7 +27018,9 @@
                 }
               ],
               "died": 38.5625,
-              "duration": 72.0625
+              "duration": 72.0625,
+              "killerPlayerId": 4,
+              "killerLoop": 1823
             },
             {
               "born": 43.5625,
@@ -26184,7 +27187,9 @@
                 }
               ],
               "died": 498.125,
-              "duration": 454.5625
+              "duration": 454.5625,
+              "killerPlayerId": 4,
+              "killerLoop": 9176
             },
             {
               "born": 528.125,
@@ -26241,7 +27246,9 @@
                 }
               ],
               "died": 662,
-              "duration": 133.875
+              "duration": 133.875,
+              "killerPlayerId": 5,
+              "killerLoop": 11798
             },
             {
               "born": 704,
@@ -26298,7 +27305,9 @@
                 }
               ],
               "died": 822.625,
-              "duration": 118.625
+              "duration": 118.625,
+              "killerPlayerId": 4,
+              "killerLoop": 14368
             },
             {
               "born": 864.625,
@@ -26355,7 +27364,9 @@
                 }
               ],
               "died": 1006.6875,
-              "duration": 142.0625
+              "duration": 142.0625,
+              "killerPlayerId": 3,
+              "killerLoop": 17313
             },
             {
               "born": 1048.6875,
@@ -26589,34 +27600,10 @@
       "win": true,
       "internalHeroName": "HeroStitches",
       "with": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -26935,34 +27922,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -27369,30 +28332,12 @@
         }
       },
       "lifespan": [
-        [
-          -33.5,
-          38.5625
-        ],
-        [
-          43.5625,
-          498.125
-        ],
-        [
-          528.125,
-          662
-        ],
-        [
-          704,
-          822.625
-        ],
-        [
-          864.625,
-          1006.6875
-        ],
-        [
-          1048.6875,
-          1188
-        ]
+        [-33.5, 38.5625],
+        [43.5625, 498.125],
+        [528.125, 662],
+        [704, 822.625],
+        [864.625, 1006.6875],
+        [1048.6875, 1188]
       ]
     },
     "1-Hero-1-10716530": {
@@ -27554,7 +28499,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -27586,7 +28535,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -27618,7 +28571,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -27646,7 +28603,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -27678,7 +28639,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -27706,7 +28671,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -27738,7 +28707,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -27770,7 +28743,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -27802,7 +28779,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -27830,7 +28811,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -27858,7 +28843,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -27890,7 +28879,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -27922,7 +28915,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -27950,7 +28947,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -27982,7 +28983,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-1057657",
+              "hero": "Chen"
+            }
           }
         },
         {
@@ -28010,7 +29015,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -28038,7 +29047,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -28070,7 +29083,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -28102,7 +29119,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -28122,7 +29143,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -28150,7 +29175,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -28178,7 +29207,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-8201680",
-            "hero": "Zeratul"
+            "hero": "Zeratul",
+            "killedBy": {
+              "player": "1-Hero-1-5712263",
+              "hero": "Chromie"
+            }
           }
         },
         {
@@ -28206,7 +29239,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -28234,7 +29271,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -28262,7 +29303,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         },
         {
@@ -28290,7 +29335,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-1579299",
-            "hero": "Murky"
+            "hero": "Murky",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -28318,7 +29367,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-3640301",
-            "hero": "Medivh"
+            "hero": "Medivh",
+            "killedBy": {
+              "player": "1-Hero-1-10716530",
+              "hero": "Li Li"
+            }
           }
         },
         {
@@ -28346,7 +29399,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-733112",
-            "hero": "Abathur"
+            "hero": "Abathur",
+            "killedBy": {
+              "player": "1-Hero-1-1286277",
+              "hero": "Sonya"
+            }
           }
         },
         {
@@ -28374,7 +29431,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-4851729",
-            "hero": "Samuro"
+            "hero": "Samuro",
+            "killedBy": {
+              "player": "1-Hero-1-9827869",
+              "hero": "The Butcher"
+            }
           }
         }
       ],
@@ -28408,7 +29469,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-4851729",
+              "hero": "Samuro"
+            }
           }
         },
         {
@@ -28440,7 +29505,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -28464,7 +29533,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-8201680",
+              "hero": "Zeratul"
+            }
           }
         },
         {
@@ -28492,7 +29565,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -28524,7 +29601,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         },
         {
@@ -28548,7 +29629,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-733112",
+              "hero": "Abathur"
+            }
           }
         },
         {
@@ -28580,7 +29665,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-3640301",
+              "hero": "Medivh"
+            }
           }
         },
         {
@@ -28612,7 +29701,11 @@
           ],
           "victim": {
             "player": "1-Hero-1-10716530",
-            "hero": "Li Li"
+            "hero": "Li Li",
+            "killedBy": {
+              "player": "1-Hero-1-1579299",
+              "hero": "Murky"
+            }
           }
         }
       ],
@@ -28664,7 +29757,9 @@
                 }
               ],
               "died": 99.1875,
-              "duration": 132.1875
+              "duration": 132.1875,
+              "killerPlayerId": 3,
+              "killerLoop": 2793
             },
             {
               "born": 105.1875,
@@ -28736,7 +29831,9 @@
                 }
               ],
               "died": 294.8125,
-              "duration": 189.625
+              "duration": 189.625,
+              "killerPlayerId": 5,
+              "killerLoop": 5923
             },
             {
               "born": 310.3125,
@@ -28763,7 +29860,9 @@
                 }
               ],
               "died": 353.75,
-              "duration": 43.4375
+              "duration": 43.4375,
+              "killerPlayerId": 4,
+              "killerLoop": 6866
             },
             {
               "born": 373.25,
@@ -28805,7 +29904,9 @@
                 }
               ],
               "died": 486.625,
-              "duration": 113.375
+              "duration": 113.375,
+              "killerPlayerId": 5,
+              "killerLoop": 8992
             },
             {
               "born": 516.625,
@@ -28832,7 +29933,9 @@
                 }
               ],
               "died": 626.875,
-              "duration": 110.25
+              "duration": 110.25,
+              "killerPlayerId": 2,
+              "killerLoop": 11236
             },
             {
               "born": 665.875,
@@ -28869,7 +29972,9 @@
                 }
               ],
               "died": 709.5,
-              "duration": 43.625
+              "duration": 43.625,
+              "killerPlayerId": 5,
+              "killerLoop": 12558
             },
             {
               "born": 751.5,
@@ -28896,7 +30001,9 @@
                 }
               ],
               "died": 783.0625,
-              "duration": 31.5625
+              "duration": 31.5625,
+              "killerPlayerId": 1,
+              "killerLoop": 13735
             },
             {
               "born": 825.0625,
@@ -28918,7 +30025,9 @@
                 }
               ],
               "died": 860.4375,
-              "duration": 35.375
+              "duration": 35.375,
+              "killerPlayerId": 2,
+              "killerLoop": 14973
             },
             {
               "born": 902.4375,
@@ -29101,34 +30210,10 @@
       "win": true,
       "internalHeroName": "HeroAna",
       "with": {
-        "ids": [
-          "1-Hero-1-9827869",
-          "1-Hero-1-1286277",
-          "1-Hero-1-5712263",
-          "1-Hero-1-1057657",
-          "1-Hero-1-10716530"
-        ],
-        "names": [
-          "OlgLeGras",
-          "PyroBoy",
-          "Volauvent",
-          "LegioXIII",
-          "jjboyz02"
-        ],
-        "heroes": [
-          "The Butcher",
-          "Sonya",
-          "Chromie",
-          "Chen",
-          "Li Li"
-        ],
-        "tags": [
-          1901,
-          1652,
-          1750,
-          1503,
-          1885
-        ],
+        "ids": ["1-Hero-1-9827869", "1-Hero-1-1286277", "1-Hero-1-5712263", "1-Hero-1-1057657", "1-Hero-1-10716530"],
+        "names": ["OlgLeGras", "PyroBoy", "Volauvent", "LegioXIII", "jjboyz02"],
+        "heroes": ["The Butcher", "Sonya", "Chromie", "Chen", "Li Li"],
+        "tags": [1901, 1652, 1750, 1503, 1885],
         "takedowns": 40,
         "level": 0,
         "stats": {
@@ -29447,34 +30532,10 @@
         }
       },
       "against": {
-        "ids": [
-          "1-Hero-1-3640301",
-          "1-Hero-1-1579299",
-          "1-Hero-1-4851729",
-          "1-Hero-1-8201680",
-          "1-Hero-1-733112"
-        ],
-        "names": [
-          "AnEzBakeOvn",
-          "Alebogg",
-          "Bandayd",
-          "Antony",
-          "Immerant"
-        ],
-        "heroes": [
-          "Medivh",
-          "Murky",
-          "Samuro",
-          "Zeratul",
-          "Abathur"
-        ],
-        "tags": [
-          1812,
-          1630,
-          1631,
-          3738,
-          1871
-        ],
+        "ids": ["1-Hero-1-3640301", "1-Hero-1-1579299", "1-Hero-1-4851729", "1-Hero-1-8201680", "1-Hero-1-733112"],
+        "names": ["AnEzBakeOvn", "Alebogg", "Bandayd", "Antony", "Immerant"],
+        "heroes": ["Medivh", "Murky", "Samuro", "Zeratul", "Abathur"],
+        "tags": [1812, 1630, 1631, 3738, 1871],
         "takedowns": 29,
         "level": 0,
         "stats": {
@@ -29881,42 +30942,15 @@
         }
       },
       "lifespan": [
-        [
-          -33,
-          99.1875
-        ],
-        [
-          105.1875,
-          294.8125
-        ],
-        [
-          310.3125,
-          353.75
-        ],
-        [
-          373.25,
-          486.625
-        ],
-        [
-          516.625,
-          626.875
-        ],
-        [
-          665.875,
-          709.5
-        ],
-        [
-          751.5,
-          783.0625
-        ],
-        [
-          825.0625,
-          860.4375
-        ],
-        [
-          902.4375,
-          1188
-        ]
+        [-33, 99.1875],
+        [105.1875, 294.8125],
+        [310.3125, 353.75],
+        [373.25, 486.625],
+        [516.625, 626.875],
+        [665.875, 709.5],
+        [751.5, 783.0625],
+        [825.0625, 860.4375],
+        [902.4375, 1188]
       ]
     }
   },
