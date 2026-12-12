@@ -270,7 +270,8 @@ const UnitType = {
   AVCapturePointDefender: 'AVCapturePointDefender',
   AllianceCavalry: 'AllianceCavalry',
   HordeCavalry: 'HordeCavalry',
-  NeutralPayload: 'Payload_Neutral'   // track ownership possible
+  NeutralPayload: 'Payload_Neutral',   // track ownership possible
+  TychusLaserDrill: 'TychusLaserDrill'
 };
 
 const BraxisUnitType = {

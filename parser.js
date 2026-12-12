@@ -816,6 +816,7 @@ function processReplay(file, opts = {}) {
 
     var team0XPEnd;
     var team1XPEnd;
+    const activeDrills = {};
 
     // player 11 = blue (0) team ai?, player 12 = red (0) team ai?
     var possibleMinionXP = { 0: 0, 1: 0 };
@@ -1387,6 +1388,22 @@ function processReplay(file, opts = {}) {
             : event.m_upkeepPlayerId - 11;
 
           nukes[id] = eventObj;
+        } else if (type === ReplayTypes.UnitType.TychusLaserDrill) {
+          const ownerHandle = playerIDMap[event.m_controlPlayerId];
+          if (ownerHandle && players[ownerHandle]) {
+            const uid = event.m_unitTagIndex + '-' + event.m_unitTagRecycle;
+            const drill = {
+              born: loopsToSeconds(event._gameloop - match.loopGameStart),
+              bornLoop: event._gameloop,
+              x: event.m_x,
+              y: event.m_y,
+            };
+            if (!players[ownerHandle].drills) {
+              players[ownerHandle].drills = [];
+            }
+            players[ownerHandle].drills.push(drill);
+            activeDrills[uid] = drill;
+          }
         } else if (type in ReplayTypes.BraxisUnitType) {
           // add things to the waves, these objects get reset when the wave launches
           let id = event.m_unitTagIndex + '-' + event.m_unitTagRecycle;
@@ -1634,6 +1651,30 @@ function processReplay(file, opts = {}) {
         if (uid in cores) {
           match.loopLength = event._gameloop;
           match.length = loopsToSeconds(match.loopLength - match.loopGameStart);
+        }
+
+        // Tychus Drakken Laser Drill
+        if (uid in activeDrills) {
+          const drill = activeDrills[uid];
+          drill.died = loopsToSeconds(event._gameloop - match.loopGameStart);
+          drill.diedLoop = event._gameloop;
+          drill.duration = drill.died - drill.born;
+          if (event.m_killerPlayerId && event.m_killerPlayerId in playerIDMap) {
+            const kHandle = playerIDMap[event.m_killerPlayerId];
+            drill.killedBy = {
+              player: kHandle,
+              hero: players[kHandle].hero,
+            };
+          } else if (typeof event.m_killerPlayerId === 'number') {
+            drill.killedBy = {
+              player: null,
+              hero: null,
+              killerPlayerId: event.m_killerPlayerId,
+            };
+          } else {
+            drill.killedBy = null;
+          }
+          delete activeDrills[uid];
         }
 
         // mercs, all maps
@@ -2241,6 +2282,22 @@ function processReplay(file, opts = {}) {
     }
 
     match.winningPlayers = match.teams[match.winner].ids;
+
+    // Close out any Drakken Laser Drills still active when the game ended
+    for (const drill of Object.values(activeDrills)) {
+      drill.died = match.length;
+      drill.diedLoop = match.loopLength;
+      drill.duration = drill.died - drill.born;
+      drill.killedBy = null;
+    }
+    for (const p in players) {
+      if (players[p].drills) {
+        players[p].drillUptime = players[p].drills.reduce(
+          (sum, d) => sum + (d.duration || 0),
+          0
+        );
+      }
+    }
 
     log.debug('[TRACKER] Event Analysis Complete');
 
