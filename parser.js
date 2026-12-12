@@ -57,6 +57,7 @@ const ReplayStatus = {
   Incomplete: -5,
   TooOld: -6,
   Unverified: -7,
+  UnsupportedPlayerCount: -8,
 };
 
 const StatusString = {
@@ -69,6 +70,7 @@ const StatusString = {
   '-5': 'Incomplete',
   '-6': 'Too Old',
   '-7': 'Unverified',
+  '-8': 'Unsupported Player Count',
 };
 
 // it's everything except gameevents which is just a massive amount of data
@@ -179,6 +181,12 @@ function getHeader(file) {
     // players
     match.playerIDs = [];
     var playerDetails = details.m_playerList;
+    if (playerDetails.length !== 10) {
+      log.warn(
+        `Games without 10 players are not supported (found ${playerDetails.length})`
+      );
+      return { status: ReplayStatus.UnsupportedPlayerCount };
+    }
 
     for (var i = 0; i < playerDetails.length; i++) {
       var pdata = playerDetails[i];
@@ -350,6 +358,12 @@ function processReplay(file, opts = {}) {
     match.heroes = [];
     match.levelTimes = { 0: {}, 1: {} };
     var playerDetails = details.m_playerList;
+    if (playerDetails.length !== 10) {
+      log.warn(
+        `Games without 10 players are not supported (found ${playerDetails.length})`
+      );
+      return { status: ReplayStatus.UnsupportedPlayerCount };
+    }
 
     log.debug('Gathering Preliminary Player Data...');
     for (var i = 0; i < playerDetails.length; i++) {
@@ -443,6 +457,13 @@ function processReplay(file, opts = {}) {
             // DEBUG
             //event.m_stringData.push({ m_value: `Player ${event.m_intData[0].m_value} [CPU]`});
             return { status: ReplayStatus.ComputerPlayerFound };
+          }
+          if (
+            event.m_stringData[0].m_value === 'None' ||
+            !event.m_stringData[1]
+          ) {
+            log.warn('Empty player slot found in PlayerInit, aborting');
+            return { status: ReplayStatus.UnsupportedPlayerCount };
           }
 
           playerIDMap[event.m_intData[0].m_value] =

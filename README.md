@@ -95,6 +95,8 @@ This parser does not allow AI games to be parsed and will throw an error if this
 * `ComputerPlayerFound = -4` - AI games will not parse.
 * `Incomplete = -5` - Partial replay detected. If the parser does not see a core destroyed it will be unable to find a winner and this status will be returned.
 * `TooOld = -6` - Related to Incomplete. Usually returned if a winner is unable to be determined from some very old replays, or some recent incomplete replays.
+* `Unverified = -7` - Replay build number exceeds `MAX_SUPPORTED_BUILD` and `overrideVerifiedBuild` was not enabled.
+* `UnsupportedPlayerCount = -8` - Games without 10 players (e.g., 4v4 custom games) are not supported.
 
 **Notes**
 
