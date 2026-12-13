@@ -11,7 +11,7 @@ const log = require('./pino.js');
 const fs = require('fs');
 const path = require('path');
 const ReplayTypes = require(path.join(__dirname, 'constants.js'));
-const heroprotocol = require('heroprotocol');
+const heroprotocol = require('@meadowsjared/heroprotocol');
 const XRegExp = require('xregexp');
 const attrs = require('./attr.js');
 
@@ -335,11 +335,11 @@ function processReplay(file, opts = {}) {
     match.date = winFileTimeToDate(details.m_timeUTC);
     log.debug(
       'Processing ' +
-        ReplayTypes.GameModeStrings[match.mode] +
-        ' game on ' +
-        match.map +
-        ' at ' +
-        match.date
+      ReplayTypes.GameModeStrings[match.mode] +
+      ' game on ' +
+      match.map +
+      ' at ' +
+      match.date
     );
 
     match.rawDate = details.m_timeUTC;
@@ -485,9 +485,9 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             'Player ' +
-              event.m_stringData[1].m_value +
-              ' has tracker ID ' +
-              event.m_intData[0].m_value
+            event.m_stringData[1].m_value +
+            ' has tracker ID ' +
+            event.m_intData[0].m_value
           );
         } else if (event.m_eventName === ReplayTypes.StatEventType.GatesOpen) {
           match.loopGameStart = event._gameloop;
@@ -874,9 +874,9 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[TRACKER] Processing XP Breakdown for team ' +
-              xpb.team +
-              ' at loop ' +
-              xpb.loop
+            xpb.team +
+            ' at loop ' +
+            xpb.loop
           );
 
           for (let j in event.m_fixedData) {
@@ -898,9 +898,9 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[TRACKER] Caching Final XP Breakdown for team ' +
-              xpb.team +
-              ' at loop ' +
-              xpb.loop
+            xpb.team +
+            ' at loop ' +
+            xpb.loop
           );
 
           for (let j in event.m_fixedData) {
@@ -1184,9 +1184,9 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[TRACKER] Mercenary camp captured by team ' +
-              cap.team +
-              ' of type ' +
-              cap.type
+            cap.team +
+            ' of type ' +
+            cap.type
           );
         } else if (
           event.m_eventName === ReplayTypes.StatEventType.SixTowersStart
@@ -1369,7 +1369,7 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[TRACKER] Triglav Protector spawned by team ' +
-              currentProtector.team
+            currentProtector.team
           );
         } else if (type === ReplayTypes.UnitType.Nuke) {
           // create an id for the unit
@@ -1540,11 +1540,11 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[MERCS] id:' +
-              id +
-              ' ' +
-              unit.type +
-              ' spawned for team ' +
-              unit.team
+            id +
+            ' ' +
+            unit.type +
+            ' spawned for team ' +
+            unit.team
           );
         } else if (type in ReplayTypes.StructureStrings) {
           let id = event.m_unitTagIndex + '-' + event.m_unitTagRecycle;
@@ -1699,10 +1699,10 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[STRUCTURES] Team ' +
-              match.structures[uid].team +
-              ' ' +
-              match.structures[uid].type +
-              ' destroyed'
+            match.structures[uid].team +
+            ' ' +
+            match.structures[uid].type +
+            ' destroyed'
           );
         }
 
@@ -1750,10 +1750,10 @@ function processReplay(file, opts = {}) {
 
               log.trace(
                 '[TRACKER] Team ' +
-                  objEvent.team +
-                  ' golem lasted for ' +
-                  objEvent.duration +
-                  ' seconds'
+                objEvent.team +
+                ' golem lasted for ' +
+                objEvent.duration +
+                ' seconds'
               );
 
               match.objective[objEvent.team].push(objEvent);
@@ -1785,10 +1785,10 @@ function processReplay(file, opts = {}) {
 
               log.trace(
                 '[TRACKER] Team ' +
-                  team +
-                  ' terror lasted for ' +
-                  loopsToSeconds(duration) +
-                  ' seconds'
+                team +
+                ' terror lasted for ' +
+                loopsToSeconds(duration) +
+                ' seconds'
               );
             }
           }
@@ -2073,10 +2073,10 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[TRACKER] Team ' +
-              objEvent.team +
-              ' golem lasted for ' +
-              objEvent.duration +
-              ' seconds'
+            objEvent.team +
+            ' golem lasted for ' +
+            objEvent.duration +
+            ' seconds'
           );
 
           match.objective[objEvent.team].push(objEvent);
@@ -2109,10 +2109,10 @@ function processReplay(file, opts = {}) {
 
           log.trace(
             '[TRACKER] Team ' +
-              team +
-              ' terror lasted for ' +
-              loopsToSeconds(duration) +
-              ' seconds'
+            team +
+            ' terror lasted for ' +
+            loopsToSeconds(duration) +
+            ' seconds'
           );
         }
       }
@@ -2389,7 +2389,7 @@ function processReplay(file, opts = {}) {
               // move command between the b presses, so if the sequence diff is 1, then it's not a bstep
               if (
                 Math.abs(currentEvent._gameloop - event._gameloop) <=
-                  BSTEP_FRAME_THRESHOLD &&
+                BSTEP_FRAME_THRESHOLD &&
                 Math.abs(currentEvent.m_sequence - event.m_sequence) > 1
               ) {
                 playerBSeq[id][currentSeq].push(event);
@@ -2492,14 +2492,14 @@ function processReplay(file, opts = {}) {
         for (const unit of Object.values(victimPlayer.units)) {
           const matchLife = unit.lives.findLast
             ? unit.lives.findLast(
-                (l) => l.killerLoop && Math.abs(l.killerLoop - td.loop) <= 16
-              )
+              (l) => l.killerLoop && Math.abs(l.killerLoop - td.loop) <= 16
+            )
             : unit.lives
-                .slice()
-                .reverse()
-                .find(
-                  (l) => l.killerLoop && Math.abs(l.killerLoop - td.loop) <= 16
-                );
+              .slice()
+              .reverse()
+              .find(
+                (l) => l.killerLoop && Math.abs(l.killerLoop - td.loop) <= 16
+              );
 
           if (matchLife) {
             matchedKillerPlayerId = matchLife.killerPlayerId;
