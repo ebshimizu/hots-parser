@@ -11,7 +11,7 @@ const log = require('./pino.js');
 const fs = require('fs');
 const path = require('path');
 const ReplayTypes = require(path.join(__dirname, 'constants.js'));
-const heroprotocol = require('@meadowsjared/heroprotocol');
+const heroprotocol = require('heroprotocol-rs');
 const XRegExp = require('xregexp');
 const attrs = require('./attr.js');
 
