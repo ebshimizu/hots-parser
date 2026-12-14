@@ -6,6 +6,7 @@
   "scripts": {
     "preversion": "npm test",
     "postversion": "git push && git push --tags",
+    "release": "npm version patch",
     "test": "node node_modules/mocha/bin/mocha"
   },
   "repository": {
