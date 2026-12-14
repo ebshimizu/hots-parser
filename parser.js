@@ -58,6 +58,7 @@ const ReplayStatus = {
   TooOld: -6,
   Unverified: -7,
   UnsupportedPlayerCount: -8,
+  Skipped: -9,
 };
 
 const StatusString = {
@@ -71,6 +72,7 @@ const StatusString = {
   '-6': 'Too Old',
   '-7': 'Unverified',
   '-8': 'Unsupported Player Count',
+  '-9': 'Skipped',
 };
 
 // it's everything except gameevents which is just a massive amount of data
@@ -94,16 +96,51 @@ const AllReplayData = [
   ReplayDataType.lobby,
 ];
 
+const MetaReplayData = [
+  ReplayDataType.header,
+  ReplayDataType.details,
+  ReplayDataType.init,
+  ReplayDataType.lobby,
+];
+const CommonPayloadData = [
+  ReplayDataType.message,
+  ReplayDataType.tracker,
+  ReplayDataType.attribute,
+];
+const AllPayloadData = [
+  ReplayDataType.game,
+  ReplayDataType.message,
+  ReplayDataType.tracker,
+  ReplayDataType.attribute,
+];
+
 function parse(file, requestedData, opts) {
   var replay = {};
+  const useFullGameEvents = Boolean(opts && opts.fullGameEvents);
 
-  // execute sync
-  for (var i in requestedData) {
-    log.debug('Retrieving ' + requestedData[i]);
-    replay[requestedData[i]] = heroprotocol.get(
-      ReplayToProtocolType[requestedData[i]],
-      file
-    );
+  if (typeof heroprotocol.getMany === 'function' && requestedData.length > 1) {
+    const requests = requestedData.map((key) => {
+      const part = ReplayToProtocolType[key];
+      if (key === ReplayDataType.game && !useFullGameEvents) {
+        return { part, options: { eventIds: [27] } };
+      }
+      return { part };
+    });
+    const raw = heroprotocol.getMany(requests, file);
+    for (const key of requestedData) {
+      replay[key] = raw[ReplayToProtocolType[key]];
+    }
+  } else {
+    // execute sync
+    for (var i in requestedData) {
+      const key = requestedData[i];
+      log.debug('Retrieving ' + key);
+      const getOpts =
+        key === ReplayDataType.game && !useFullGameEvents
+          ? { eventIds: [27] }
+          : undefined;
+      replay[key] = heroprotocol.get(ReplayToProtocolType[key], file, getOpts);
+    }
   }
 
   if (opts) {
@@ -119,7 +156,7 @@ function parse(file, requestedData, opts) {
 
   // battletags
   replay.tags = {};
-  if (replay[ReplayDataType.lobby]) {
+  if (replay[ReplayDataType.lobby] && replay.details) {
     replay.tags = getBattletags(replay[ReplayDataType.lobby], replay.details.m_playerList);
   }
 
@@ -242,6 +279,29 @@ function getBattletags(buffer, playerList) {
   }
 }
 
+function extractPartyIdsFromBattleLobby(lobbyBuf, battleTags) {
+  const result = {};
+  if (!Buffer.isBuffer(lobbyBuf)) return result;
+  let searchFrom = 0;
+  for (const tag of battleTags) {
+    const tagBuf = Buffer.from(tag, 'utf8');
+    let idx = lobbyBuf.indexOf(tagBuf, searchFrom);
+    if (idx === -1) {
+      idx = lobbyBuf.indexOf(tagBuf);
+    }
+    if (idx >= 2 && lobbyBuf[idx - 1] === tagBuf.length) {
+      searchFrom = idx + tagBuf.length;
+      if (idx >= 10 && (lobbyBuf[idx - 10] & 0xf0) === 0x10 && lobbyBuf[idx - 2] !== 0x20) {
+        const partyHex = lobbyBuf.subarray(idx - 9, idx - 1).toString('hex');
+        result[tag.toLowerCase()] = /^0+$/.test(partyHex) ? null : partyHex;
+      } else {
+        result[tag.toLowerCase()] = null;
+      }
+    }
+  }
+  return result;
+}
+
 // processes a replay file and adds it to the database
 // the parser no longer requires a heroes talents instance to function.
 function processReplay(file, opts = {}) {
@@ -255,15 +315,8 @@ function processReplay(file, opts = {}) {
   try {
     log.info('Parsing ' + file);
 
-    // parse it
-    var data;
-
-    if (opts.getBMData) {
-      data = parse(file, AllReplayData);
-    } else {
-      data = parse(file, CommonReplayData);
-    }
-
+    // Phase 1: parse lightweight metadata first so unverified, invalid, or filtered replays exit early
+    var data = parse(file, MetaReplayData, opts);
     var details = data.details;
 
     // start with the match, since a lot of things are keyed off of it
@@ -301,6 +354,79 @@ function processReplay(file, opts = {}) {
       data.initdata.m_syncLobbyState.m_gameDescription.m_gameOptions.m_ammId;
 
     if (match.mode === null) match.mode = -1;
+
+    var playerDetails = details.m_playerList;
+    if (playerDetails.length !== 10) {
+      log.warn(
+        `Games without 10 players are not supported (found ${playerDetails.length})`
+      );
+      return { status: ReplayStatus.UnsupportedPlayerCount };
+    }
+
+    const preliminaryPlayers = [];
+    for (let i = 0; i < playerDetails.length; i++) {
+      const pdata = playerDetails[i];
+      let hero = pdata.m_hero;
+      if (hero === 'Lúcio') hero = 'Lucio';
+      const ToonHandle =
+        pdata.m_toon.m_region +
+        '-' +
+        pdata.m_toon.m_programId +
+        '-' +
+        pdata.m_toon.m_realm +
+        '-' +
+        pdata.m_toon.m_id;
+      let tag;
+      for (let j = i; j < data.tags.length; j++) {
+        if (ToonHandle === data.tags[j].ToonHandle) {
+          tag = parseInt(data.tags[j].tag);
+          break;
+        }
+      }
+      preliminaryPlayers.push({
+        name: pdata.m_name,
+        hero,
+        team: pdata.m_teamId,
+        ToonHandle,
+        tag,
+        partyId: null,
+      });
+    }
+
+    if (Buffer.isBuffer(data.battlelobby)) {
+      const partyByTag = extractPartyIdsFromBattleLobby(
+        data.battlelobby,
+        preliminaryPlayers
+          .filter((p) => p.tag !== undefined && !Number.isNaN(p.tag))
+          .map((p) => `${p.name}#${p.tag}`)
+      );
+      for (const p of preliminaryPlayers) {
+        if (p.tag !== undefined && !Number.isNaN(p.tag)) {
+          const key = `${p.name}#${p.tag}`.toLowerCase();
+          if (key in partyByTag) {
+            p.partyId = partyByTag[key];
+          }
+        }
+      }
+    }
+
+    if (typeof opts.shouldParse === 'function') {
+      const keep = opts.shouldParse({
+        file,
+        version: match.version,
+        type: match.type,
+        mode: match.mode,
+        players: preliminaryPlayers,
+      });
+      if (!keep) {
+        return { status: ReplayStatus.Skipped };
+      }
+    }
+
+    // Phase 2: parse full event streams now that metadata checks passed
+    const payloadTypes = opts.getBMData ? AllPayloadData : CommonPayloadData;
+    const payloadData = parse(file, payloadTypes, opts);
+    Object.assign(data, payloadData);
 
     // map details
     // for localization reasons we need the internal map name from the EndOfGameTalentChoices event
@@ -357,13 +483,6 @@ function processReplay(file, opts = {}) {
     match.playerIDs = [];
     match.heroes = [];
     match.levelTimes = { 0: {}, 1: {} };
-    var playerDetails = details.m_playerList;
-    if (playerDetails.length !== 10) {
-      log.warn(
-        `Games without 10 players are not supported (found ${playerDetails.length})`
-      );
-      return { status: ReplayStatus.UnsupportedPlayerCount };
-    }
 
     log.debug('Gathering Preliminary Player Data...');
     for (var i = 0; i < playerDetails.length; i++) {
@@ -371,31 +490,17 @@ function processReplay(file, opts = {}) {
       var pdoc = {};
 
       // collect data
-      pdoc.hero = pdata.m_hero;
-      // some uh, unicode issues here
-      // we're gonna use the NA hero name and remove his ú
-      if (pdoc.hero === 'Lúcio') pdoc.hero = 'Lucio';
-
+      pdoc.hero = preliminaryPlayers[i].hero;
       pdoc.name = pdata.m_name;
       pdoc.uuid = pdata.m_toon.m_id;
       pdoc.region = pdata.m_toon.m_region;
       pdoc.realm = pdata.m_toon.m_realm;
-
-      pdoc.ToonHandle =
-        pdata.m_toon.m_region +
-        '-' +
-        pdata.m_toon.m_programId +
-        '-' +
-        pdata.m_toon.m_realm +
-        '-' +
-        pdata.m_toon.m_id;
-
-      // ok so actually search forward here and look for a name match
-      for (let j = i; j < data.tags.length; j++) {
-        if (pdoc.ToonHandle === data.tags[j].ToonHandle) {
-          pdoc.tag = parseInt(data.tags[j].tag);
-          break;
-        }
+      pdoc.ToonHandle = preliminaryPlayers[i].ToonHandle;
+      if (preliminaryPlayers[i].tag !== undefined) {
+        pdoc.tag = preliminaryPlayers[i].tag;
+      }
+      if (preliminaryPlayers[i].partyId) {
+        pdoc.partyId = preliminaryPlayers[i].partyId;
       }
 
       // match region should be logged too, since all players should be
@@ -476,9 +581,11 @@ function processReplay(file, opts = {}) {
             data.attributeevents.scopes[event.m_intData[0].m_value]['4008'][0]
               .value
           );
-          players[event.m_stringData[1].m_value].hero = opts.useAttributeName
-            ? attrName
-            : attrs.heroAttribute[attrName];
+          if (opts.useAttributeName) {
+            players[event.m_stringData[1].m_value].hero = attrName;
+          } else if (!players[event.m_stringData[1].m_value].hero) {
+            players[event.m_stringData[1].m_value].hero = attrs.heroAttribute[attrName];
+          }
 
           // right hero names should be tracked here...
           match.heroes.push(players[event.m_stringData[1].m_value].hero);
