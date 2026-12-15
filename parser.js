@@ -18,8 +18,8 @@ const attrs = require('./attr.js');
 // uncomment for debug
 // log.level = 'trace';
 
-// 2.55.2.87306
-const MAX_SUPPORTED_BUILD = 98348;
+// 2.57.1.98858
+const MAX_SUPPORTED_BUILD = 98858;
 
 const BSTEP_FRAME_THRESHOLD = 8;
 
@@ -329,6 +329,7 @@ function processReplay(file, opts = {}) {
 
     // version check
     if (
+      !opts.ignoreBuildWarnings &&
       match.version.m_build > MAX_SUPPORTED_BUILD &&
       !opts.overrideVerifiedBuild
     ) {
@@ -337,6 +338,7 @@ function processReplay(file, opts = {}) {
       );
       return { status: ReplayStatus.Unverified };
     } else if (
+      !opts.ignoreBuildWarnings &&
       match.version.m_build > MAX_SUPPORTED_BUILD &&
       opts.overrideVerifiedBuild === true
     ) {
