@@ -117,16 +117,17 @@ const AllPayloadData = [
 function parse(file, requestedData, opts) {
   var replay = {};
   const useFullGameEvents = Boolean(opts && opts.fullGameEvents);
+  const allowUnknownBuild = Boolean(opts && (opts.overrideVerifiedBuild || opts.ignoreBuildWarnings));
 
   if (typeof heroprotocol.getMany === 'function' && requestedData.length > 1) {
     const requests = requestedData.map((key) => {
       const part = ReplayToProtocolType[key];
       if (key === ReplayDataType.game && !useFullGameEvents) {
-        return { part, options: { eventIds: [27] } };
+        return { part, options: { eventIds: [27], allowUnknownBuild } };
       }
       return { part };
     });
-    const raw = heroprotocol.getMany(requests, file);
+    const raw = heroprotocol.getMany(requests, file, allowUnknownBuild ? { allowUnknownBuild: true } : undefined);
     for (const key of requestedData) {
       replay[key] = raw[ReplayToProtocolType[key]];
     }
@@ -137,8 +138,10 @@ function parse(file, requestedData, opts) {
       log.debug('Retrieving ' + key);
       const getOpts =
         key === ReplayDataType.game && !useFullGameEvents
-          ? { eventIds: [27] }
-          : undefined;
+          ? { eventIds: [27], allowUnknownBuild }
+          : allowUnknownBuild
+            ? { allowUnknownBuild: true }
+            : undefined;
       replay[key] = heroprotocol.get(ReplayToProtocolType[key], file, getOpts);
     }
   }
